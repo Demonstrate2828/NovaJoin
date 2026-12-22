@@ -1,0 +1,6 @@
+name: NovaJoin
+version: 1.0.0
+main: space.nova.novajoin.NovaJoin
+api-version: '1.21'
+description: Minimal gray join and quit messages for NOVA SMP
+author: NOVA SMP
